@@ -23,8 +23,9 @@ works both at the GitHub Pages address and at the custom domain.
 
 ## Common edits
 
-- **App Store launch:** in `index.html`, find the `AT LAUNCH` comment and swap the
-  "Coming soon" text for Apple's official badge and the App Store link.
+- **App Store badge:** Apple's official "Download on the App Store" badge
+  (`assets/img/app-store-badge.svg`, unmodified) links to
+  https://apps.apple.com/app/id6809612363.
 - **Screenshots:** web-sized JPGs (600 x 1300) live in `assets/img/screenshots/`.
   Replace a file to swap one; see the `SCREENSHOTS` comment in `index.html`.
 - **Privacy policy:** the text is a word-for-word copy of

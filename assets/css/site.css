@@ -52,6 +52,9 @@ a:hover { color: var(--blue-2); }
 .hero p.sub { font-size: clamp(17px, 4.4vw, 21px); color: #DCE4FA; margin: 0 auto 28px; max-width: 32em; }
 .store-badge { display: inline-flex; align-items: center; gap: 10px; background: #000; color: #fff; border: 1px solid rgba(255,255,255,.55); border-radius: 12px; padding: 10px 20px; font-weight: 600; font-size: 16px; text-decoration: none; }
 .store-badge svg { width: 22px; height: 22px; fill: #fff; }
+.app-store-link { display: inline-block; line-height: 0; border-radius: 9px; }
+.app-store-link img { display: block; width: 162px; height: 54px; }
+.app-store-link:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 .hero .fine { font-size: 14px; color: #C9D6F5; margin-top: 14px; }
 
 /* Sections */
