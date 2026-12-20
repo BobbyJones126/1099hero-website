@@ -10,7 +10,8 @@ Hosted on GitHub Pages from the `main` branch (root folder).
 ```
 index.html            Home page (/)
 support/index.html    Support + FAQ (/support/)  <- App Store "Support URL"
-privacy/index.html    Privacy Policy (/privacy/) <- App Store "Privacy Policy URL"
+privacy/index.html    Privacy Policy (/privacy/) <- App Store + Google Play "Privacy Policy URL"
+terms/index.html      Terms of Use (/terms/)     <- linked from the Android subscription screen
 404.html              Not-found page
 assets/css/site.css   One shared stylesheet
 assets/img/           Logo, icon, favicon, share image (og-image.png)
@@ -28,9 +29,9 @@ works both at the GitHub Pages address and at the custom domain.
   https://apps.apple.com/app/id6809612363.
 - **Screenshots:** web-sized JPGs (600 x 1300) live in `assets/img/screenshots/`.
   Replace a file to swap one; see the `SCREENSHOTS` comment in `index.html`.
-- **Privacy policy:** the text is a word-for-word copy of
-  https://bobbyjones126.github.io/contractorhero-legal/privacy-policy.html.
-  If you change one, change the other the same way.
+- **Privacy policy:** one policy for iPhone and Android. This is the only full
+  copy: https://bobbyjones126.github.io/contractorhero-legal/privacy-policy.html
+  now just redirects here (Dec 20, 2026), so edit only this file.
 - **Logo and icon files** are copied unchanged from the app's `/brand` folder.
   Don't edit them here.
 
