@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get 1099 Hero – iPhone and Android</title>
+<meta name="description" content="Get 1099 Hero: download it on the App Store for iPhone, or get one email when it's ready for Android.">
+<link rel="canonical" href="https://1099hero.app/get/">
+<meta name="theme-color" content="#2A52C9">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="1099 Hero">
+<meta property="og:title" content="Get 1099 Hero">
+<meta property="og:description" content="Track every mile and every expense. On the App Store for iPhone; coming soon to Android.">
+<meta property="og:url" content="https://1099hero.app/get/">
+<meta property="og:image" content="https://1099hero.app/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+/* ================================================================
+   SMART LINK SETTINGS. This is the only place to change.
+
+   When the Android app is on Google Play, paste its link between
+   the quotes below. Android visitors will then go straight to
+   Google Play instead of seeing the "Notify me" page:
+     var GOOGLE_PLAY_URL = "https://play.google.com/store/apps/details?id=...";
+   ================================================================ */
+var GOOGLE_PLAY_URL = "";
+var APP_STORE_URL = "https://apps.apple.com/app/id6809612363";
+
+(function () {
+  var ua = navigator.userAgent || "";
+  // iPadOS 13+ reports itself as a Mac; a Mac has no touch screen.
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+              (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var root = document.documentElement;
+  if (isIOS) {
+    root.className += " is-ios";
+    location.replace(APP_STORE_URL);
+  } else if (isAndroid) {
+    if (GOOGLE_PLAY_URL) {
+      root.className += " is-ios"; // same "Opening the store..." view
+      location.replace(GOOGLE_PLAY_URL);
+    } else {
+      root.className += " is-android";
+    }
+  } else {
+    root.className += " is-desktop";
+  }
+})();
+</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=3">
+<style>
+  .get { background: linear-gradient(135deg, var(--blue-1), var(--blue-2)); color: #fff; padding: 40px 0 48px; text-align: center; }
+  .get .wrap { max-width: 560px; }
+  .get .app-icon { width: 88px; height: 88px; margin: 0 auto 16px; border-radius: 20px; box-shadow: 0 10px 26px rgba(0,0,0,.3); }
+  .get h1 { font-size: clamp(28px, 7.5vw, 40px); line-height: 1.12; letter-spacing: -.015em; margin: 0 0 12px; }
+  .get p.lead { color: #DCE4FA; font-size: 18px; margin: 0 auto 22px; }
+  .get .fine { font-size: 14px; color: #C9D6F5; margin: 12px 0 0; }
+  .card { background: #fff; color: var(--text); border-radius: var(--radius); padding: 22px 20px; margin: 18px 0 0; text-align: center; box-shadow: 0 12px 30px rgba(0,0,0,.18); }
+  .card h2 { color: var(--blue-text); font-size: 22px; line-height: 1.2; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; color: var(--muted); }
+  .card .app-store-link { margin: 4px auto 0; }
+  .notify-form { display: flex; flex-direction: column; gap: 10px; margin: 0; }
+  .notify-form label { position: absolute; left: -9999px; }
+  .notify-form input[type="email"] { width: 100%; font: inherit; font-size: 17px; padding: 14px 16px; border: 1.5px solid #C7CDE0; border-radius: 14px; color: var(--text); background: #fff; }
+  .notify-form input[type="email"]:focus { border-color: var(--blue-1); outline: 3px solid rgba(42,82,201,.25); outline-offset: 0; }
+  .notify-form .btn { border: 0; cursor: pointer; width: 100%; font: inherit; font-weight: 700; font-size: 17px; }
+  .notify-form .btn[disabled] { opacity: .7; cursor: default; }
+  .notify-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .small-print { font-size: 13.5px; color: var(--muted); margin: 12px 0 0 !important; }
+  .form-msg { margin: 10px 0 0 !important; font-weight: 600; }
+  .form-msg.err { color: #B3261E; }
+  .thanks h2 { margin-bottom: 6px; }
+  .opening { display: none; }
+  @media (min-width: 560px) { .notify-form { flex-direction: row; } .notify-form .btn { width: auto; white-space: nowrap; } }
+
+  /* Device views. With no JavaScript, everything shows. */
+  .is-ios .get-main, .is-ios .site-footer { display: none; }
+  .is-ios .opening { display: block; }
+  .is-android .not-android { display: none; }
+  .is-android .ios-headline { display: none; }
+  .android-headline { display: none; }
+  .is-android .android-headline { display: block; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="1099 Hero home"><img src="../assets/img/logo-horizontal-light-bg.svg" alt="1099 Hero" width="134" height="34"></a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="../#features">Features</a>
+      <a href="../support/">Support</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- iPhone/iPad (and Android once GOOGLE_PLAY_URL is set) only see this while the store opens. -->
+  <section class="get opening">
+    <div class="wrap">
+      <img class="app-icon" src="../assets/img/icon-256.png" alt="" width="88" height="88">
+      <h1>Opening the store…</h1>
+      <p class="lead">If nothing happens, <a style="color:#fff;font-weight:700" href="https://apps.apple.com/app/id6809612363">tap here for the App Store</a>.</p>
+    </div>
+  </section>
+
+  <section class="get get-main">
+    <div class="wrap">
+      <img class="app-icon" src="../assets/img/icon-256.png" alt="1099 Hero app icon" width="88" height="88">
+
+      <div class="ios-headline">
+        <h1>Get 1099 Hero</h1>
+        <p class="lead">Track every mile and every expense. Drives log themselves, receipts fill in from a photo.</p>
+      </div>
+      <div class="android-headline">
+        <h1>1099 Hero is coming to Android</h1>
+        <p class="lead">Get one email when it's ready. Track every mile and every expense — drives log themselves, receipts fill in from a photo.</p>
+      </div>
+
+      <div class="card not-android">
+        <h2>iPhone</h2>
+        <p>Available now on the App Store.</p>
+        <a class="app-store-link" href="https://apps.apple.com/app/id6809612363"><img src="../assets/img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
+        <p class="small-print">For iPhone. Free 14-day trial.</p>
+      </div>
+
+      <div class="card" id="android">
+        <div id="notify-box">
+          <h2 class="not-android">Android</h2>
+          <p class="not-android">Coming soon. Get one email when it's ready.</p>
+          <!-- MAILERLITE: paste the form address from MailerLite (Forms › your form › Embed › HTML,
+               the action="https://assets.mailerlite.com/jsonp/…/subscribe" value) into action="" below. -->
+          <form class="notify-form" id="notify-form" action="" method="post" novalidate>
+            <label for="notify-email">Email address</label>
+            <input type="email" id="notify-email" name="fields[email]" placeholder="you@example.com" autocomplete="email" inputmode="email" required>
+            <input type="hidden" name="fields[source]" id="notify-source" value="">
+            <input type="hidden" name="ml-submit" value="1">
+            <input type="hidden" name="anticsrf" value="true">
+            <div class="hp" aria-hidden="true"><label for="notify-website">Leave this empty</label><input type="text" id="notify-website" name="website" tabindex="-1" autocomplete="off"></div>
+            <button class="btn" type="submit">Notify me</button>
+          </form>
+          <p class="form-msg err" id="notify-msg" role="alert" hidden></p>
+          <noscript><p class="small-print">Or email <a href="mailto:support@1099hero.app?subject=Notify%20me%3A%20Android">support@1099hero.app</a> with "Android" in the subject.</p></noscript>
+          <p class="small-print">We'll only email you about 1099 Hero. Unsubscribe anytime. <a href="../privacy/#waitlist">Privacy</a></p>
+        </div>
+        <div class="thanks" id="notify-thanks" hidden tabindex="-1">
+          <h2>Thanks, you're on the list!</h2>
+          <p>We'll send you one email when 1099 Hero is ready on Google Play.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <img src="../assets/img/logo-horizontal-dark-bg.svg" alt="1099 Hero" width="118" height="30">
+      <ul class="footer-links">
+        <li><a href="../support/">Support</a></li>
+        <li><a href="../privacy/">Privacy Policy</a></li>
+        <li><a href="../terms/">Terms of Use</a></li>
+        <li><a href="mailto:support@1099hero.app">support@1099hero.app</a></li>
+      </ul>
+    </div>
+    <p class="copy">© 2026 1099 Hero. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var form = document.getElementById("notify-form");
+  var email = document.getElementById("notify-email");
+  var msg = document.getElementById("notify-msg");
+  var box = document.getElementById("notify-box");
+  var thanks = document.getElementById("notify-thanks");
+  var btn = form.querySelector("button");
+
+  // ?src=NAME from a card or flyer: kept only as a short code, saved with the signup.
+  var m = /[?&]src=([^&#]*)/i.exec(location.search);
+  var src = m ? decodeURIComponent(m[1].replace(/\+/g, " ")).toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40) : "";
+  document.getElementById("notify-source").value = src;
+
+  function showError(text) { msg.textContent = text; msg.hidden = false; }
+  function showThanks() { box.hidden = true; thanks.hidden = false; thanks.focus(); }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    msg.hidden = true;
+    var value = (email.value || "").trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) { showError("Please enter a valid email address."); email.focus(); return; }
+    if (document.getElementById("notify-website").value) { showThanks(); return; } // spam bot
+
+    var action = form.getAttribute("action");
+    if (!action) {
+      // The email list isn't connected yet: send the address to support by email instead.
+      location.href = "mailto:support@1099hero.app?subject=" + encodeURIComponent("Notify me: 1099 Hero for Android") +
+        "&body=" + encodeURIComponent("Please email me when 1099 Hero is on Google Play.\n\n" + value + (src ? "\n(src: " + src + ")" : ""));
+      return;
+    }
+
+    btn.disabled = true; btn.textContent = "Sending…";
+    fetch(action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
+      .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+      .then(function (data) {
+        if (data && data.success) { showThanks(); }
+        else { throw new Error("not ok"); }
+      })
+      .catch(function () {
+        btn.disabled = false; btn.textContent = "Notify me";
+        showError("Sorry, that didn't go through. Please try again, or email support@1099hero.app.");
+      });
+  });
+})();
+</script>
+</body>
+</html>

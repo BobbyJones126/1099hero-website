@@ -12,6 +12,9 @@ index.html            Home page (/)
 support/index.html    Support + FAQ (/support/)  <- App Store "Support URL"
 privacy/index.html    Privacy Policy (/privacy/) <- App Store + Google Play "Privacy Policy URL"
 terms/index.html      Terms of Use (/terms/)     <- linked from the Android subscription screen
+get/index.html        Smart link (/get) for cards and QR codes: iPhone -> App Store,
+                      Android -> waitlist (or Google Play once GOOGLE_PLAY_URL is set),
+                      desktop -> both. MailerLite form address goes in the form's action="".
 404.html              Not-found page
 assets/css/site.css   One shared stylesheet
 assets/img/           Logo, icon, favicon, share image (og-image.png)
